@@ -14,8 +14,8 @@ The script "term_optimise.R" aims to track and replicate a target series defined
 * "date_base": the monthly time series accompanying the target series (sixth column); 
 * "Reference curve": the target price series provided as actual forward agreements.
 
-The goal is to track the target series (green line in the figure below) from the starting points started in the csv file. This tracking must satisfy the market conditions (i.e. match the quarterly averages as close as possible) which having maximum correlation relative to the target series.
-Two tracker series are introduced given the starting point (the first two observations in the [csv file](https://github.com/hkalager/misc/blob/main/term_quotes.csv)). The base tracker series (blue line) co-moves with the green series.
+The goal is to track the target series (green line in the figure below) from the starting points provided in the csv file. This tracking must satisfy the market conditions (i.e. match the quarterly averages as close as possible) and have maximum correlation relative to the target series. The latter configuration is formulated by using the correlation function and two penalty terms for deviations from observed values (through _penalty_observed_=1) and initially forecasted figures (through _penalty_forecast_0=.5). These penalty terms can be amended by a practitioner pending the context.
 
+Two tracker series are introduced given the starting point. The base tracker series (blue line) co-moves with the green series with a correlation coefficient of 0.742. The optimised series (red line) is optimised to maximise the correlation while penalising deviations from the base series. The optimised series has a correlation coefficient of 0.812. See the figure below for a comparison.  
 ![term_structure](https://user-images.githubusercontent.com/85748589/157899689-8507c315-4dfc-48d6-823b-9c16e8f1fc72.png)
  
