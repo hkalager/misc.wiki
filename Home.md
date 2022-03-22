@@ -3,7 +3,12 @@ Welcome to the misc wiki!
 This repository contains some ad hoc scripts written on an as-you-go basis. 
 
 # Prime number finder 
-The scripts "prime_n.py" and "prime_n.R" identify and print the first n prime numbers. These scripts are optimised to reduce the number of trials. The running time is also printed in both codes to compare the execution of codes in Python vs R. 
+The scripts "prime_n.py", "prime_n.R", and "prime_n.m" identify and print the first n prime numbers. These scripts are optimised to reduce the number of trials. The running time is printed to compare the execution of similar scripts in Python vs R vs MATLAB.
+Execution times are:
+- 0.001 sec for Python
+- 0.015 sec for Matlab
+- 0.029 sec for R
+
 
 # Term structure optimiser
 The script "term_optimise.R" aims to track and replicate a target series defined in the last column of ["term_quotes.csv"](https://github.com/hkalager/misc/blob/main/term_quotes.csv). The csv file contains six columns: 
