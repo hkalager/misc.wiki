@@ -6,7 +6,7 @@ This repository contains some ad hoc scripts written on an as-you-go basis.
 The scripts "prime_n.py", "prime_n.R", and "prime_n.m" identify and print the first n prime numbers. These scripts are optimised to reduce the number of trials. The running time is printed to compare the execution of similar scripts in Python vs R vs MATLAB.
 Execution times are:
 - 0.001 sec for Python
-- 0.015 sec for Matlab
+- 0.018 sec for Matlab
 - 0.029 sec for R
 
 
